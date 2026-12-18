@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UOTP: Unwritten, Off the Page</title>
+<meta name="claude:search" content="UOTP (Unwritten, Off the Page) is a resource site for high school teachers. It pairs research-backed strategies with unfiltered classroom experience, and includes interactive tools such as a strategy finder, check-in question generator, timer and a peer question board. Styled like a notebook with margin notes. Similar to Edutopia or a teacher forum.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef1f5;--card:#fbfcfd;--ink:#16202e;--soft:#4b586b;--line:#c9d3e0;--margin:#d6455d;--hl:#f2d13b;--hlink:#16202e;--pen:#2457c5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141a24;--card:#1b2331;--ink:#e8edf5;--soft:#9aa7ba;--line:#2e3a4d;--margin:#ef6b80;--hl:#c9a91c;--hlink:#101620;--pen:#8fb2ff;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141a24;--card:#1b2331;--ink:#e8edf5;--soft:#9aa7ba;--line:#2e3a4d;--margin:#ef6b80;--hl:#c9a91c;--hlink:#101620;--pen:#8fb2ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.65 "Source Serif 4",Georgia,serif;
+background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-attachment:local}
+body::before{content:"";position:fixed;inset:0 auto 0 max(14px,calc(50% - 560px));width:2px;background:var(--margin);opacity:.55;pointer-events:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pen);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px 0 40px}
+h1,h2,h3,.sans{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+.hand{font-family:Caveat,"Segoe Script",cursive;color:var(--pen);font-weight:700;font-size:1.35rem;line-height:1.2}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;flex-wrap:wrap}
+.logo{font:800 1.5rem "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.03em}
+.logo span{background:var(--hl);color:var(--hlink);padding:0 6px;margin-left:2px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font:500 .95rem "Bricolage Grotesque",sans-serif;flex-wrap:wrap}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-color:var(--margin);text-underline-offset:5px}
+.hero{padding:56px 0 64px;position:relative}
+.hero h1{font-size:clamp(2.8rem,8vw,6rem);font-weight:800;margin:0 0 24px;max-width:11ch}
+.hero h1 s{text-decoration-color:var(--margin);text-decoration-thickness:5px;color:var(--soft)}
+.hero p.lead{max-width:34em;font-size:1.25rem;margin:0 0 28px}
+.note{position:absolute;right:0;top:70px;max-width:190px;transform:rotate(4deg)}
+.note::before{content:"";display:block;width:60px;height:30px;margin-bottom:6px;border-bottom:3px solid var(--pen);border-left:3px solid var(--pen);border-radius:0 0 0 40px;transform:rotate(-10deg)}
+.btn{display:inline-block;font:700 1rem "Bricolage Grotesque",sans-serif;background:var(--ink);color:var(--paper);padding:13px 22px;border:0;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink);margin-left:10px}
+section{padding:56px 0}
+h2{font-size:clamp(2rem,4.5vw,3rem);margin:0 0 12px;font-weight:800}
+.sub{max-width:38em;color:var(--soft);margin:0 0 32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink);background:var(--card)}
+.two>div{padding:30px}.two>div+div{border-left:2px dashed var(--ink)}
+.two h3{font-size:1.6rem;margin:0 0 10px}
+.two ul{padding-left:1.1em;margin:12px 0 0}.two li{margin:6px 0}
+.tag{font:600 .8rem "Bricolage Grotesque",sans-serif;padding:2px 9px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--soft);color:var(--soft);white-space:nowrap}
+.tag.real{background:var(--hl);color:var(--hlink);box-shadow:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{font:600 .95rem "Bricolage Grotesque",sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--ink);padding:7px 15px;border-radius:99px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--ink);padding:22px;border-radius:2px}
+.card h3{font-size:1.25rem;margin:8px 0 8px}
+.card p{margin:0 0 12px;font-size:1rem;line-height:1.55}
+details summary{cursor:pointer;font:600 .95rem "Bricolage Grotesque",sans-serif;color:var(--pen)}
+details[open] summary{margin-bottom:8px}
+.realnote{background:var(--hl);color:var(--hlink);padding:10px 12px;font-size:.98rem;margin:0}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.tool{background:var(--card);border:2px solid var(--ink);padding:24px}
+.tool h3{margin:0 0 6px;font-size:1.35rem}
+.tool p.d{font-size:.95rem;color:var(--soft);margin:0 0 16px}
+.q{font:500 1.35rem/1.3 "Source Serif 4",serif;font-style:italic;min-height:5.2em;margin:0 0 16px}
+.clock{font:800 3.4rem "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:6px 0 14px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+select,input,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:3px;padding:9px 11px;width:100%}
+textarea{min-height:92px;resize:vertical}
+.thread{background:var(--card);border:1.5px solid var(--line);padding:20px;margin-bottom:16px}
+.thread h3{font-size:1.15rem;margin:6px 0}
+.reply{border-left:3px solid var(--margin);padding:2px 0 2px 14px;margin:12px 0;font-size:1rem}
+.reply small{display:block;color:var(--soft);font-family:"Bricolage Grotesque",sans-serif}
+.form{display:grid;gap:10px;margin-bottom:28px;max-width:640px}
+footer{border-top:2px solid var(--ink);padding:34px 0 48px;margin-top:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.95rem;color:var(--soft)}
+.pill{display:inline-block;margin-top:14px;font:600 .9rem "Bricolage Grotesque",sans-serif;color:var(--soft)}
+@media(max-width:760px){.two{grid-template-columns:1fr}.two>div+div{border-left:0;border-top:2px dashed var(--ink)}.note{position:static;transform:rotate(-2deg);margin:0 0 20px}.btn.alt{margin:10px 0 0}body{font-size:17px}.wrap{padding:0 18px 0 30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+  <a class="logo" href="#top">UOTP<span>Unwritten</span></a>
+  <ul><li><a href="#sides">Two sides</a></li><li><a href="#library">Library</a></li><li><a href="#tools">Tools</a></li><li><a href="#table">The Table</a></li><li><a href="uotp-shop.html">Guides</a></li></ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="note hand">the part the training binder skipped</div>
+  <h1>Not everything is <s>written</s> in a book.</h1>
+  <p class="lead">UOTP is where teachers get what research can tell them and what only a classroom can. Strategies, digital tools and honest stories for developing the whole student, in any subject.</p>
+  <a class="btn" href="#library">Browse the library</a><a class="btn alt" href="#table">Pull up a chair</a><a class="btn alt" href="uotp-shop.html">Shop guides</a>
+</header>
+
+<section id="sides">
+  <h2>Two sides, one page.</h2>
+  <p class="sub">Every resource is labeled, so you always know whether you are reading the evidence or the experience.</p>
+  <div class="two">
+    <div><span class="tag">On the page</span><h3>The research</h3>
+      <p>Plain-language summaries of what studies show about learning, motivation, wellbeing and behavior, with sources you can check.</p>
+      <ul><li>Step-by-step strategy guides</li><li>Printable activities and templates</li><li>Aligned to CASEL and state standards</li></ul></div>
+    <div><span class="tag real">Off the page</span><h3>The real room</h3>
+      <p>What are other educators trying this week? Read the latest questions and join the conversation.</p><div id="latest"></div><p><a href="#table">Join The Table →</a></p></div>
+  </div>
+</section>
+
+<section id="library">
+  <h2>The library</h2>
+  <p class="sub">Grades 9–12, any subject. Pick a topic, then open a card to see the practice and the unwritten part.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+  <div class="grid" id="cards"></div>
+</section>
+
+<section id="tools">
+  <h2>Digital tools</h2>
+  <p class="sub">Small, free tools you can open on the projector and use today.</p>
+  <div class="tools">
+    <div class="tool"><h3>Check-in cards</h3><p class="d">Pick a purpose, get a question that opens the room.</p>
+      <label class="sans" for="ctx">Purpose</label><select id="ctx" style="margin-bottom:14px"><option value="start">Start of class</option><option value="tense">After a hard day</option><option value="think">Thinking skills</option><option value="future">Looking ahead</option></select>
+      <p class="q" id="q" aria-live="polite"></p><button class="btn" id="nq">Another question</button><p><a href="uotp-two-minute-check-in.pdf" download>Download the free Two-Minute Check-In (PDF)</a></p></div>
+    <div class="tool"><h3>Do Now timer</h3><p class="d">A quiet, big-number countdown for warm-ups and resets.</p>
+      <div class="clock" id="clock" aria-live="off">05:00</div>
+      <div class="row" style="margin-bottom:12px"><button class="chip" data-m="2">2 min</button><button class="chip" data-m="5">5 min</button><button class="chip" data-m="10">10 min</button></div>
+      <div class="row"><button class="btn" id="go">Start</button><button class="btn alt" id="rs" style="margin:0">Reset</button></div></div>
+    <div class="tool"><h3>Claim checker</h3><p class="d">Five questions to run any source or AI answer through with students.</p>
+      <div id="chk"></div><p class="hand" id="score" style="margin:10px 0 0" aria-live="polite">Tick what you can answer.</p></div>
+  </div>
+</section>
+
+<section id="table">
+<h2>The Table</h2>
+<p class="sub">Ask a classroom question or share what worked. Everyone can read the discussion. Sign in to join in.</p>
+<div class="thread" id="join">
+<strong>Keep students anonymous.</strong> Leave out names, schools, contact details and identifying circumstances. Posts appear publicly under your chosen name. <a href="privacy.html">Privacy</a> · <a href="terms.html">Community terms</a>
+<form id="signin" hidden><label>Email for a private sign-in link<input type="email" required autocomplete="email"></label><button class="btn">Send sign-in link</button></form>
+<div id="member" hidden>
+<div class="row"><strong id="who"></strong><button class="chip" id="logout">Sign out</button></div>
+<label id="choose">Choose a permanent public display name before your first post<input id="nickname" maxlength="35" minlength="2" placeholder="Ms Rivera"></label>
+<form id="ask"><label>What would you like other educators to weigh in on?<textarea required minlength="5" maxlength="1600" placeholder="My class goes quiet during discussions. What has worked for you?"></textarea></label><button class="btn">Post question publicly</button></form>
+</div></div>
+<div class="row" id="filters" hidden><button class="chip" id="all">All questions</button><button class="chip" id="mine" hidden>My questions</button><button class="chip" id="refresh">Refresh</button></div>
+<p id="feedback" role="status"></p><div id="threads"></div>
+<button id="older" class="chip" hidden>Older questions</button>
+</section>
+<style>#table [hidden]{display:none!important}#table form,#table label{display:block;margin:14px 0}#table textarea,#table input{box-sizing:border-box;margin:6px 0}#table .thread,#latest{overflow-wrap:anywhere}#table .body{white-space:pre-wrap}#table .row{align-items:center;margin:12px 0}#table .thread small{font:500 .9rem system-ui;color:var(--soft)}#latest a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}#table .chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}</style>
+<section id="shop">
+  <h2>Go deeper with the guides.</h2>
+  <p class="sub">When you want the full plan, our downloadable guides give you actionable steps and implementation timelines, starting at $35.</p>
+  <a class="btn" href="uotp-shop.html">Browse the guides</a> <a class="btn alt" href="uotp-shop.html#free">Free sample</a>
+</section>
+
+<footer>
+  <div><strong class="sans" style="color:var(--ink)">UOTP</strong><br>Unwritten, off the page. Now teachers come to the table.</div>
+  <div><a href="uotp-shop.html">Guides</a><br>Built by and for educators.<br>Never share identifiable student information.</div>
+<div style="flex-basis:100%" aria-label="Policies"><a style="display:inline-block;margin:4px 16px 4px 0" href="privacy.html">Privacy Policy</a> <a style="display:inline-block;margin:4px 16px 4px 0" href="terms.html">Terms of Use</a> <a style="display:inline-block;margin:4px 16px 4px 0" href="refunds.html">Digital Download Refund Policy</a> <a style="display:inline-block;margin:4px 16px 4px 0" href="intellectual-property.html">Intellectual Property and Classroom License</a><br>© 2026 Unwritten Off the Page. All rights reserved.</div></footer>
+</div>
+
+<script>
+const S=[
+["Thinking","Annotate to argue","Have students mark claim, evidence and gap in any text, in any subject. Reading becomes a conversation instead of a scavenger hunt.","Give them three colors and one page. Ten annotated lines beat a fully highlighted chapter."],
+["Thinking","Lateral reading","Students open new tabs to learn who is behind a source before reading it closely.","Run it on something they care about, like a viral clip. Source checking on a textbook gets eye-rolls."],
+["Wellbeing","Two-minute check-in","A brief, consistent routine that lets students signal stress and lets you spot patterns early.","The student who says “fine” three days running is the one to find at the door."],
+["Wellbeing","Knowing when to refer","Know the signs that go beyond a rough week, and the path to a counselor in your building.","Learn your counselor’s name and preferred way to be told before you need them."],
+["Engagement","Choice with guardrails","Offer two or three ways to show learning, all tied to the same standard.","Too many options stalls half the room. Three is plenty."],
+["Engagement","Re-engaging a drifting student","Reconnect through relationship first, then reset a small, achievable task.","A private, specific sentence (“I noticed your last paragraph”) works better than a deadline reminder."],
+["Behavior","Restorative conversation","Ask what happened, who was affected and what would repair it, instead of only assigning a consequence.","Do it when you are both calm. The next day is usually better than the same period."],
+["Behavior","Routines that run themselves","Predictable entry, transition and exit routines reduce the number of daily conflicts.","Teach the routine like content for the first two weeks, then protect it."],
+["Digital & AI","Audit the AI answer","Students find errors, missing sources and overconfidence in a machine-written response.","Seed one deliberate mistake in advance so the hunt always pays off."],
+["Digital & AI","Online footprint talk","Walk through what is permanent, searchable and visible to colleges and employers.","Let a former student tell it. They are more believable than we are."],
+["Life readiness","Read the real document","Use a lease, loan offer or terms of service as a close-reading text.","Redact, then ask “what would you do before signing?” Students never forget it."],
+["Life readiness","Say it out loud","Short, structured speaking tasks to build confidence in explaining ideas and asking for what they need.","Pair talk first. Nobody wants to be the first voice in a silent room."]];
+const topics=["All",...new Set(S.map(s=>s[0]))];let cur="All";
+const chips=document.getElementById("chips"),cards=document.getElementById("cards");
+function drawChips(){chips.innerHTML="";topics.forEach(t=>{const b=document.createElement("button");b.className="chip";b.textContent=t;b.setAttribute("aria-pressed",t===cur);b.onclick=()=>{cur=t;drawChips();drawCards()};chips.appendChild(b)})}
+function esc(x){const d=document.createElement("div");d.textContent=x;return d.innerHTML}
+function drawCards(){cards.innerHTML=S.filter(s=>cur==="All"||s[0]===cur).map(s=>`<article class="card"><span class="tag">${esc(s[0])}</span><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><details><summary>The unwritten part</summary><p class="realnote">${esc(s[3])}</p></details></article>`).join("")}
+drawChips();drawCards();
+
+const Q={start:["What is one thing you are carrying into this room today?","What is something small that went right this week?","If today were a weather forecast, what would it be?","What do you need from this class today?"],
+tense:["What is one thing that would make tomorrow easier?","Who or what helped you get through today?","What is something you wish adults understood right now?","What is one thing you can let go of before you leave?"],
+think:["What is the strongest piece of evidence you saw today, and why?","What would have to be true for the opposite claim to be right?","What did you assume before you started that changed?","Who might disagree with this source, and why?"],
+future:["What skill from this class might you use in ten years?","What is one thing you are curious about that school hasn’t covered?","Describe a person you admire. What did they practice?","What is one small step you can take this week toward something you want?"]};
+let last="";const qEl=document.getElementById("q"),ctx=document.getElementById("ctx");
+function nq(){const a=Q[ctx.value];let n;do{n=a[Math.floor(Math.random()*a.length)]}while(n===last&&a.length>1);last=n;qEl.textContent=n}
+document.getElementById("nq").onclick=nq;ctx.onchange=nq;nq();
+
+let sec=300,iv=null;const clock=document.getElementById("clock"),go=document.getElementById("go");
+function show(){clock.textContent=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0")}
+function stop(){clearInterval(iv);iv=null;go.textContent="Start"}
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{stop();sec=b.dataset.m*60;show()});
+go.onclick=()=>{if(iv){stop();return}if(sec<=0)return;go.textContent="Pause";iv=setInterval(()=>{sec--;show();if(sec<=0){stop();clock.textContent="Time"}},1000)};
+document.getElementById("rs").onclick=()=>{stop();sec=300;show()};
+
+const C=["Who wrote or made this?","What is their evidence, and can I find it?","What is missing or left out?","Who else reports this, and do they agree?","How does it want me to feel, and why?"];
+const chk=document.getElementById("chk");
+chk.innerHTML=C.map((c,i)=>`<label style="display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:1rem;cursor:pointer"><input type="checkbox" style="width:20px;height:20px;margin-top:4px;flex:none"> ${c}</label>`).join("");
+chk.onchange=()=>{const n=chk.querySelectorAll("input:checked").length;document.getElementById("score").textContent=n===5?"Now it’s worth trusting. Or at least worth quoting.":n?n+" of 5 answered.":"Tick what you can answer."};
+
+</script><script src="table-config.js"></script><script src="table.js"></script>
+</body>
+</html>
